@@ -1,5 +1,6 @@
 __pycache__/
 *.pyc
+/personal_agent_SW/data/train-0_comments.json
 
 # Keep private templates and generated API payloads out of Git.
 ethics_local_prompts/
