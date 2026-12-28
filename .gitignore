@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+
+# Keep private templates and generated API payloads out of Git.
+ethics_local_prompts/
+batch_input*.jsonl
+*.bundle
